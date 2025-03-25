@@ -3,8 +3,12 @@
 </p>
 
 <p align="center">
-  <img alt="Static Badge" src="https://img.shields.io/badge/LANGAUGE-%ED%95%9C%EA%B5%AD%EC%96%B4-orange?style=for-the-badge">
-  <img alt="Static Badge" src="https://img.shields.io/badge/LANGAUGE-ENGLISH-orange?style=for-the-badge">
+  <a href="https://github.com/HuiSungz/Unity-AddressableResourcesSystem/wiki/%5BKR%5D-HOME">
+    <img alt="Static Badge" src="https://img.shields.io/badge/LANGAUGE-%ED%95%9C%EA%B5%AD%EC%96%B4-orange?style=for-the-badge">
+  </a>
+  <a href="https://github.com/HuiSungz/Unity-AddressableResourcesSystem/wiki/%5BEN%5D-HOME">
+    <img alt="Static Badge" src="https://img.shields.io/badge/LANGAUGE-ENGLISH-orange?style=for-the-badge">
+  </a>
 </p>
 
 <p align="center">
