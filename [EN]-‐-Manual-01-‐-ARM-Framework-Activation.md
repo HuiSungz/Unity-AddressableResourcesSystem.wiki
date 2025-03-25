@@ -44,7 +44,7 @@ public static class Callbacks
 
 - This approach allows components and objects to execute or load after initialization, even in synchronous mode.
 
-### 03. 사용 예제
+### 03. Usage Examples
 
 1️⃣ Sync Activation Example:
 
