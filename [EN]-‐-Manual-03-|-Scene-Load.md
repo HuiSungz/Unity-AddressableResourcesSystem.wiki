@@ -1,7 +1,7 @@
 ## ARM Scene Loading System Usage Guide
 
 - Asynchronously load/activate/unload Addressable scenes through `ARM.Scenes`
-- Returns [ARMOperationHandle](https://github.com/HuiSungz/Unity-AddressableResourcesSystem/wiki/%5BKR%5D-%E2%80%90-Features-%7C-Container-Handle) for progress tracking, completion callbacks, and synchronous detection (polling).
+- Returns [ARMOperationHandle](https://github.com/HuiSungz/Unity-AddressableResourcesSystem/wiki/%5BEN%5D-%E2%80%90-Features-%7C-Container-Handle) for progress tracking, completion callbacks, and synchronous detection (polling).
 
 ### 01. Supported Features
 
