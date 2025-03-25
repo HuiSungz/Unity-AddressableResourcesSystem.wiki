@@ -1,7 +1,7 @@
 ## ARM Asset Loading System Usage Guide
 
 - Addressable assets can be loaded and released in Batch or Individual mode through `ARM.Assets`
-- Operations are processed asynchronously, and loading progress and completion can be monitored through [ARMOperationHandle](https://github.com/HuiSungz/Unity-AddressableResourcesSystem/wiki/%5BKR%5D-%E2%80%90-Features-%7C-Container-Handle)
+- Operations are processed asynchronously, and loading progress and completion can be monitored through [ARMOperationHandle](https://github.com/HuiSungz/Unity-AddressableResourcesSystem/wiki/%5BEN%5D-%E2%80%90-Features-%7C-Container-Handle)
 
 ### 01. Supported Features
 
