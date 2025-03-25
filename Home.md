@@ -14,3 +14,9 @@
 <p align="center">
 Select your language. Can translate.
 </p>
+
+<p align="center">
+<a href="https://github.com/users/huisungz/sponsorship">
+  <img src="https://github.com/user-attachments/assets/d7dfc32d-bb84-452c-a7ee-c0b5ba3b487a" alt="Sponsor">
+</a>
+</p>
