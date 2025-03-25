@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-Select your language. Can translate.
+Select your language. You can translate.
 </p>
 
 <p align="center">
